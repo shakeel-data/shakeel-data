@@ -2,7 +2,7 @@
   <h1>Shakeel Ahamed K</h1>
   <p>
     <strong>Full-Stack Product Engineer · Business Data Analytics</strong><br />
-    Founder at <strong>Shazz Digital</strong> · Building production web systems, automated AI pipelines, and commercial analytics platforms.
+    <strong>Shazz Digital</strong> · Building production web systems, automated AI pipelines, and commercial analytics platforms.
   </p>
 
 <p>
@@ -47,7 +47,7 @@ Analytical, execution-focused engineer combining a foundation in business data a
 
 ### Experience
 
-**Full-Stack Product Engineer and Founder** · Shazz Digital *(Apr 2025 – Present · Chennai, India)*
+**Full-Stack Product Engineer** · Shazz Digital *(Apr 2025 – Present · Chennai, India)*
 - Architected and shipped production e-commerce platforms, booking portals, and admin dashboards (Henna by Falina, Rifa RO Systems, Razack Packaging Centre).
 - Engineered automated WhatsApp order flows, group moderation bots, PDF quotation generators, and Razorpay/UPI webhooks to streamline daily business operations.
 - Delivered hands-on Power BI, DAX, and Power Query ETL workshops for **50+ working professionals** across client teams in Chennai.
