@@ -94,7 +94,7 @@ Analytical, execution-focused engineer combining a foundation in business data a
 | **[Churn Prediction & Segmentation](https://github.com/shakeel-data/churn-prediction-dashboard)** | Unsupervised customer clustering and PCA framework · `Python` `scikit-learn` `KMeans` `PCA` |
 | **[GenAI Autonomous Data Agent](https://github.com/shakeel-data/genai-autonomous-data-agent)** | Automated sales insights and KPI transformation pipeline · `Python` `Excel` `Power Query` |
 
-[View all public repositories (including forecasting & BI dashboards) →](https://github.com/shakeel-data?tab=repositories)
+[View all public repositories →](https://github.com/shakeel-data?tab=repositories)
 
 ---
 
