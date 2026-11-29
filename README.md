@@ -5,16 +5,10 @@
     Founder at <strong>Shazz Digital</strong> · Building production web systems, automated AI pipelines, and commercial analytics platforms.
   </p>
 
-  <p>
-    <a href="https://shakeelahamedk.vercel.app/" target="_blank" rel="noopener noreferrer">
-      <img src="https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="https://www.linkedin.com/in/shakeel-data" target="_blank" rel="noopener noreferrer">
-      <img src="https://img.shields.io/badge/LinkedIn-181717?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
-    </a>
-    <a href="mailto:shakeelahamedk.dev@gmail.com">
-      <img src="https://img.shields.io/badge/shakeelahamedk.dev%40gmail.com-181717?style=flat-square&logo=gmail&logoColor=EA4335" alt="Gmail" />
-    </a>
+<p>
+    <a href="https://shakeelahamedk.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="https://custom-icon-badges.demolab.com/badge/Portfolio-181717?style=flat-square&logo=globe&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/shakeel-data" target="_blank" rel="noopener noreferrer"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-181717?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+    <a href="mailto:shakeelahamedk.dev@gmail.com"><img src="https://img.shields.io/badge/shakeelahamedk.dev%40gmail.com-181717?style=flat-square&logo=gmail&logoColor=EA4335" alt="Gmail" /></a>
   </p>
 </div>
 
