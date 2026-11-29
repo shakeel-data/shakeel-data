@@ -1,138 +1,96 @@
-<div align="center"> 
-  <h1>Hi there, I'm Shakeel Ahamed <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px" /></h1> 
+<div align="left">
+  <h1>Shakeel Ahamed K</h1>
   <p>
-    <strong>Data Analytics & Digital Business Professional</strong> <br />
-    Bridging Commercial Operations and Technical AI Data Engines
-  </p> 
-
-  <p>
-    <a href="https://www.linkedin.com/in/shakeel-data" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="mailto:shakeelahamed6618@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-    </a>
-    <a href="https://shakeelahamedk.vercel.app/" target="_blank">
-      <img width="30" height="30" alt="icon" src="https://github.com/user-attachments/assets/f4c5a124-dc75-4663-b112-215e4e7029bd" alt="Portfolio"/>
-    </a>
+    <strong>Full-Stack Product & AI Engineer · Business Data Analytics</strong><br />
+    Building production web systems, automated AI pipelines, and commercial analytics platforms.
   </p>
 
-  <!-- Profile Views Badge -->
   <p>
-    <img src="https://komarev.com/ghpvc/?username=shakeel-data&label=Profile%20Views&color=blue&style=flat-square" alt="Profile Views"/>
+    <a href="https://shakeelahamedk.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/Portfolio-4285F4?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
+    </a>
+    <a href="https://www.linkedin.com/in/shakeel-data" target="_blank" rel="noopener noreferrer">
+      <img src="https://img.shields.io/badge/LinkedIn-181717?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:shakeelahamedk.dev@gmail.com">
+      <img src="https://img.shields.io/badge/shakeelahamedk.dev%40gmail.com-181717?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    </a>
   </p>
 </div>
 
 ---
 
-## 🚀 About Me
+### Overview
 
-I am an analytical, detail-oriented professional combining a solid foundation in business data analytics (B.Com, May 2024 | MBA Business Data Analytics Student) with hands-on technical execution across database integration, automated workflows, and operational tracking pipelines. 
-
-My primary focus is eliminating friction in business environments—whether that involves troubleshooting high-volume transactional account data anomalies, restructuring reporting systems inside Microsoft Excel and Power BI, or deploying custom full-stack web architectures integrated with enterprise AI models and external Meta APIs to optimize digital business conversion channels. I design systems to be clean, responsive, and deeply optimized for actionable corporate decision-making.
+Analytical, execution-focused engineer combining a foundation in business data analytics (**B.Com · MBA Business Data Analytics**) with full-stack software and AI systems engineering. I design and deploy low-latency web applications, automated LLM workflows, and structured reporting pipelines that eliminate operational friction and support data-backed decisions.
 
 ---
 
-## ⚙️ Fully Integrated Tech Stack
+### Selected Production Systems
 
-<div align="center">
-  <!-- Data Analytics & Visualization Engine -->
-  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Advanced Excel"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-  <img src="https://img.shields.io/badge/Power_Query-0A0A0A?style=for-the-badge&logo=microsoft&logoColor=white" alt="Power Query"/>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
-  <img src="https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Workspace"/>
-  <br />
+> Client production codebases and self-hosted infrastructure remain private for security and IP isolation. Live deployments are linked below.
 
-  <!-- Programming Languages & Logic Libraries -->
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-  <br />
-
-  <!-- Cloud, Databases & Modern Web Automation -->
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase Backend"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js Development"/>
-  <img src="https://img.shields.io/badge/Meta_API-0081FB?style=for-the-badge&logo=meta&logoColor=white" alt="Meta/WhatsApp Business APIs"/>
-  <img src="https://img.shields.io/badge/Gemini_API-121212?style=for-the-badge&logo=google-gemini&logoColor=white" alt="Google Gemini API"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=Jupyter&logoColor=white" alt="Jupyter Notebooks"/>
-</div>
+| System | Status | Architecture & Impact | Stack |
+| :--- | :---: | :--- | :--- |
+| **[Rifa RO Systems](https://www.rifarosystems.com)** | ![Live](https://img.shields.io/badge/Live-16A34A?style=flat-square) | Field-operations platform, customer portal, automated commercial quotations, one-tap WhatsApp billing, and **RiMo** (in-app AI scheduling and invoicing agent). | `Next.js` `Supabase` `Gemini API` `WhatsApp API` |
+| **[Razack Packaging Centre](https://razackpackagingcentre.com)** | ![Live](https://img.shields.io/badge/Live-16A34A?style=flat-square) | B2B e-commerce platform with WhatsApp order workflows and tenant-isolated, encrypted private artwork storage. | `Next.js` `Supabase` `Tailwind CSS` `Meta API` |
+| **[Henna by Falina](https://www.hennabyfalina.com)** | ![Live](https://img.shields.io/badge/Live-16A34A?style=flat-square) | B2C e-commerce storefront and PWA integrated with a zero-login Telegram admin bot for real-time catalog and order control. | `Next.js` `PWA` `Supabase` `Telegram Bot API` |
+| **Career Copilot** | ![Private](https://img.shields.io/badge/Self--Hosted-334155?style=flat-square) | Autonomous job-scraping, deterministic prefiltering, two-stage Gemini triage/resume tailoring, and WeasyPrint 1-page PDF pipeline with Telegram delivery. | `FastAPI` `Python` `n8n` `Docker` `SQLite` `OCI ARM64` |
 
 ---
 
-## 💼 Professional Experience
+### Technical Stack
 
-### Full-Stack Product Engineer
-*Freelance | Apr 2025 – Present*
-- **Full-Stack Application Delivery**: Architect and deploy scalable commercial web applications using Next.js and Tailwind CSS integrated with robust Supabase backend databases for local enterprise clients.
-- **Workflow Automation & Systems Integration**: Engineered real-time communication modules connecting frontend interfaces directly to the automated Meta/WhatsApp Business API notification triggers, increasing user engagement and operational tracking capabilities.
-- **Advanced Analytics & AI Enablement**: Built customized data validation models in Python and configured multi-format reporting pipelines leveraging AI-augmented productivity solutions to increase cumulative analytics efficiency metrics by **40%** for professional cohorts.
-
-### AR Process Executive
-*Omega Healthcare Management Services | Sep 2024 – Mar 2025*
-- **Operational Data Integrity**: Investigated and resolved high-volume transactional account data discrepancies across internal custom CRM portals, maintaining strict **100% data compliance** and error-free insurance coverage verification boundaries.
-- **Systemic Issue Resolution**: Structured daily operational verification logs inside Microsoft Excel and built data-cleansing templates, reducing internal pipeline reporting inconsistencies by **25%** via rigorous data validation routines and critical troubleshooting strategies.
-
-### Corporate Logistics Analyst Intern
-*Chennai Port Authority | Academic Internship | Jan 2024 – Feb 2024*
-- **Operational Tracking Analysis**: Audited cargo data trends and port logistics workflows, evaluating shipment parameters and departmental throughput metrics for **100+ daily freight entries**.
-- **Financial Compliance Structuring**: Supported departmental financial documentation and statutory accounting processes across **3 major administrative units**, verifying import/export paperwork compliance rules against customs boundaries for **50+ weekly operational runs**.
-
----
-
-## 📊 High-Impact Data & AI Projects
-
-| Project | Core Stack Technologies |
+| Domain | Technologies |
 | :--- | :--- |
-| **[AI-Powered Sentiment Analysis on Google Product Launch](https://github.com/shakeel-data/youtube-sentiment-analysis)** | `Python`, `TensorFlow`, `Gemini API`, `YouTube API`, `Natural Language Processing` |
-| **[Customer Segmentation & Market Clustering Framework](https://github.com/shakeel-data/churn-prediction-dashboard)** | `Python`, `Scikit-learn`, `KMeans`, `Principal Component Analysis (PCA)`, `Jupyter Notebook` |
-| **[Sales Insights & Business Performance Data Pipeline](https://github.com/shakeel-data/genai-autonomous-data-agent)** | `Microsoft Excel (Advanced)`, `Power Query Data Transformation`, `KPI Metric Dashboards` |
+| **Backend, AI & Automation** | ![Python](https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=3776AB) ![FastAPI](https://img.shields.io/badge/FastAPI-181717?style=flat-square&logo=fastapi&logoColor=009688) ![Gemini API](https://img.shields.io/badge/Gemini_API-181717?style=flat-square&logo=googlegemini&logoColor=8E75B2) ![n8n](https://img.shields.io/badge/n8n-181717?style=flat-square&logo=n8n&logoColor=EA4B71) ![Docker](https://img.shields.io/badge/Docker-181717?style=flat-square&logo=docker&logoColor=2496ED) ![Meta API](https://img.shields.io/badge/Meta_API-181717?style=flat-square&logo=meta&logoColor=0081FB) |
+| **Web & Databases** | ![Next.js](https://img.shields.io/badge/Next.js-181717?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-181717?style=flat-square&logo=typescript&logoColor=3178C6) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-181717?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![Supabase](https://img.shields.io/badge/Supabase-181717?style=flat-square&logo=supabase&logoColor=3ECF8E) ![SQLite](https://img.shields.io/badge/SQLite-181717?style=flat-square&logo=sqlite&logoColor=003B57) |
+| **Data Science & BI** | ![Pandas](https://img.shields.io/badge/Pandas-181717?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-181717?style=flat-square&logo=numpy&logoColor=013243) ![scikit-learn](https://img.shields.io/badge/scikit--learn-181717?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![TensorFlow](https://img.shields.io/badge/TensorFlow-181717?style=flat-square&logo=tensorflow&logoColor=FF6F00) ![Power BI](https://img.shields.io/badge/Power_BI-181717?style=flat-square&logo=powerbi&logoColor=F2C811) ![Tableau](https://img.shields.io/badge/Tableau-181717?style=flat-square&logo=tableau&logoColor=E97627) ![Excel](https://img.shields.io/badge/Excel-181717?style=flat-square&logo=microsoftexcel&logoColor=217346) |
 
 ---
 
-## 📜 Verified Professional Certifications
+### Experience
 
-<p align="left">
-  <a href="https://www.coursera.org/account/accomplishments/professional-cert/GZKZ5OE8IGCO" target="_blank" rel="noopener noreferrer">
-     <img src= "https://github.com/user-attachments/assets/610e4f07-edbb-4a9c-be6b-faa912bae91c" alt="Google" width="30" style="vertical-align:middle;"/>
-    <span><b> Google AI Professional Certificate</b></span>
-  </a>
-</p>  
+**Full-Stack Product Engineer** · Freelance *(Apr 2025 – Present)*
+- Architected and deployed commercial web applications using Next.js, Tailwind CSS, and Supabase for B2B and B2C clients.
+- Engineered real-time notification and operational workflows connecting frontend portals to Meta/WhatsApp Business and Telegram APIs.
+- Built Python data-validation models and AI-assisted reporting pipelines that improved analytical throughput by **40%**.
 
-<p align="left">
-  <a href="https://www.coursera.org/account/accomplishments/professional-cert/WT57ED6RK0T8" target="_blank" rel="noopener noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" alt="IBM" width="37" style="vertical-align:middle;"/>
-    <span><b> IBM Machine Learning Professional Certificate</b></span>
-  </a>
-</p>
+**AR Process Executive** · Omega Healthcare Management Services *(Sep 2024 – Mar 2025)*
+- Audited and resolved high-volume transactional account anomalies across internal CRM systems with **100% compliance** on coverage verification.
+- Built standardized Excel validation and cleansing templates, reducing internal pipeline reporting discrepancies by **25%**.
 
-<p align="left">
-  <a href="https://www.coursera.org/account/accomplishments/professional-cert/90F7XBIW9DHJ" target="_blank" rel="noopener noreferrer">
-    <img src="https://cdn.simpleicons.org/meta/0081FB" alt="Meta" width="32" style="vertical-align:middle;"/>
-    <span><b> Meta Database Engineer Professional Certificate</b></span>
-  </a>
-</p>
-
-<p align="left">
-  <a href="https://www.coursera.org/account/accomplishments/professional-cert/R6YAPT8WAUZZ" target="_blank" rel="noopener noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft" width="28" style="vertical-align:middle;"/>
-    <span><b> Microsoft Power BI Data Analyst Professional Certificate</b></span>
-  </a>
-</p> 
-
-<p align="left">
-  <a href="https://certx.in/certificate/08982a60-ee18-43e4-9061-8f0dc40fd449297718" target="_blank" rel="noopener noreferrer">
-    <span><b> Python using AI Certificate</b></span>
-  </a>
-</p> 
+**Corporate Logistics Analyst Intern** · Chennai Port Authority *(Jan 2024 – Feb 2024)*
+- Evaluated cargo throughput and logistics workflows across **100+ daily freight entries**.
+- Supported statutory accounting and customs compliance verification across **3 administrative units** covering **50+ weekly operational runs**.
 
 ---
 
-## 📈 GitHub System Analytics
+### Open-Source Data & AI Repositories
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shakeel-data&show_icons=true&theme=transparent&hide_border=true&title_color=4285F4&icon_color=3ECF8E&text_color=5f6368" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shakeel-data&layout=compact&theme=transparent&hide_border=true&title_color=4285F4&text_color=5f6368" alt="Top Languages"/>
-</p>
+| Repository | Focus & Stack |
+| :--- | :--- |
+| **[YouTube Sentiment Analysis](https://github.com/shakeel-data/youtube-sentiment-analysis)** | NLP sentiment pipeline on Google product launches · `Python` `TensorFlow` `Gemini API` `YouTube API` |
+| **[Churn Prediction & Segmentation](https://github.com/shakeel-data/churn-prediction-dashboard)** | Unsupervised customer clustering and PCA framework · `Python` `scikit-learn` `KMeans` `PCA` |
+| **[GenAI Autonomous Data Agent](https://github.com/shakeel-data/genai-autonomous-data-agent)** | Automated sales insights and KPI transformation pipeline · `Python` `Excel` `Power Query` |
+
+---
+
+### Certifications
+
+| Issuer | Credential |
+| :---: | :--- |
+| <img src="https://github.com/user-attachments/assets/610e4f07-edbb-4a9c-be6b-faa912bae91c" alt="Google" width="22" /> | **[Google AI Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/GZKZ5OE8IGCO)** |
+| <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" alt="IBM" width="30" /> | **[IBM Machine Learning Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/WT57ED6RK0T8)** |
+| <img src="https://cdn.simpleicons.org/meta/0081FB" alt="Meta" width="24" /> | **[Meta Database Engineer Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/90F7XBIW9DHJ)** |
+| <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft" width="20" /> | **[Microsoft Power BI Data Analyst Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/R6YAPT8WAUZZ)** |
+| <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" width="20" /> | **[Python using AI Certificate](https://certx.in/certificate/08982a60-ee18-43e4-9061-8f0dc40fd449297718)** |
+
+---
+
+### GitHub Activity
+
+<div align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=shakeel-data&show_icons=true&theme=transparent&hide_border=true&title_color=4285F4&icon_color=4285F4&text_color=6e7781" alt="GitHub Stats" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shakeel-data&layout=compact&theme=transparent&hide_border=true&title_color=4285F4&text_color=6e7781" alt="Top Languages" height="150" />
+</div>
