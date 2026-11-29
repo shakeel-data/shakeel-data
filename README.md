@@ -1,7 +1,7 @@
 <div align="left">
   <h1>Shakeel Ahamed K</h1>
   <p>
-    <strong>Full-Stack Product & AI Engineer · Business Data Analytics</strong><br />
+    <strong>Full-Stack Product Engineer · Business Data Analytics</strong><br />
     Founder at <strong>Shazz Digital</strong> · Building production web systems, automated AI pipelines, and commercial analytics platforms.
   </p>
 
