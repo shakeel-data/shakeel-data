@@ -7,18 +7,13 @@
 
   <p>
     <a href="https://shakeelahamedk.vercel.app/" target="_blank" rel="noopener noreferrer">
-      <img src="https://github.com/user-attachments/assets/f4c5a124-dc75-4663-b112-215e4e7029bd" alt="Portfolio" width="18" height="18" align="absmiddle" />
-      <strong>&nbsp;Portfolio</strong>
+      <img src="https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
     </a>
-    &nbsp;&nbsp;&middot;&nbsp;&nbsp;
     <a href="https://www.linkedin.com/in/shakeel-data" target="_blank" rel="noopener noreferrer">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" alt="LinkedIn" width="18" height="18" align="absmiddle" />
-      <strong>&nbsp;LinkedIn</strong>
+      <img src="https://img.shields.io/badge/LinkedIn-181717?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
     </a>
-    &nbsp;&nbsp;&middot;&nbsp;&nbsp;
     <a href="mailto:shakeelahamedk.dev@gmail.com">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Gmail" width="18" height="18" align="absmiddle" />
-      <strong>&nbsp;shakeelahamedk.dev@gmail.com</strong>
+      <img src="https://img.shields.io/badge/shakeelahamedk.dev%40gmail.com-181717?style=flat-square&logo=gmail&logoColor=EA4335" alt="Gmail" />
     </a>
   </p>
 </div>
