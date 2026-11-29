@@ -33,7 +33,7 @@ Analytical, execution-focused engineer combining a foundation in business data a
 
 ### Selected Production Systems
 
-> Client production codebases and self-hosted infrastructure remain private for security and IP isolation. Live deployments are linked below.
+> Client production codebases and proprietary applications remain private for security and IP isolation. Live deployments are linked below.
 
 | System | Status | Architecture & Impact | Stack |
 | :--- | :---: | :--- | :--- |
@@ -41,6 +41,7 @@ Analytical, execution-focused engineer combining a foundation in business data a
 | **[Rifa RO Systems](https://www.rifarosystems.com)** | ![Live](https://img.shields.io/badge/Live-16A34A?style=flat-square) | Field-operations platform, customer portal, automated commercial quotations, one-tap WhatsApp billing, and **RiMo** (in-app AI scheduling and invoicing agent). | `Next.js` `Supabase` `Gemini API` `WhatsApp API` |
 | **[Razack Packaging Centre](https://razackpackagingcentre.com)** | ![Live](https://img.shields.io/badge/Live-16A34A?style=flat-square) | B2B e-commerce platform with WhatsApp order workflows and tenant-isolated, encrypted private artwork storage. | `Next.js` `Supabase` `Tailwind CSS` `Meta API` |
 | **Career Copilot** | ![Private](https://img.shields.io/badge/Self--Hosted-334155?style=flat-square) | Autonomous job-scraping, deterministic prefiltering, two-stage Gemini triage/resume tailoring, and WeasyPrint 1-page PDF pipeline with Telegram delivery. | `FastAPI` `Python` `n8n` `Docker` `SQLite` `OCI ARM64` |
+| **FirmFlow** | ![Private](https://img.shields.io/badge/Desktop_App-334155?style=flat-square) | Local-first, offline desktop finance and accounting productivity assistant with OS credential keyring security and zero cloud dependency. | `Rust` `Tauri` `React` `TypeScript` `SQLite` |
 
 ---
 
