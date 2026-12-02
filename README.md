@@ -26,6 +26,7 @@ Analytical, execution-focused engineer combining a foundation in business data a
 
 | System | Status | Architecture & Impact | Stack |
 | :--- | :---: | :--- | :--- |
+| **[Easiq](https://easiq.shakeelahamedk-dev.workers.dev/)** | ![Live](https://img.shields.io/badge/Live-16A34A?style=flat-square) | Browser-local PWA utility suite for image compression/conversion, PDF tools, metadata scrubbing, offline OCR, and AI upscaling with zero file uploads. | `React` `TypeScript` `Vite` `WebAssembly` `PWA` `Cloudflare` |
 | **[Henna by Falina](https://www.hennabyfalina.com)** | ![Live](https://img.shields.io/badge/Live-16A34A?style=flat-square) | B2C e-commerce storefront and PWA integrated with a zero-login Telegram admin bot for real-time catalog and order control. | `Next.js` `PWA` `Supabase` `Telegram Bot API` |
 | **[Rifa RO Systems](https://www.rifarosystems.com)** | ![Live](https://img.shields.io/badge/Live-16A34A?style=flat-square) | Field-operations platform, customer portal, automated commercial quotations, one-tap WhatsApp billing, and **RiMo** (in-app AI scheduling and invoicing agent). | `Next.js` `Supabase` `Gemini API` `WhatsApp API` |
 | **[Razack Packaging Centre](https://razackpackagingcentre.com)** | ![Live](https://img.shields.io/badge/Live-16A34A?style=flat-square) | B2B e-commerce platform with WhatsApp order workflows and tenant-isolated, encrypted private artwork storage. | `Next.js` `Supabase` `Tailwind CSS` `Meta API` |
@@ -47,12 +48,12 @@ Analytical, execution-focused engineer combining a foundation in business data a
 
 ### Experience
 
-**Full-Stack Product Engineer** · Shazz Digital *(Apr 2025 – Present · Chennai, India)*
-- Architected and shipped production e-commerce platforms, booking portals, and admin dashboards (Henna by Falina, Rifa RO Systems, Razack Packaging Centre).
-- Engineered automated WhatsApp order flows, group moderation bots, PDF quotation generators, and Razorpay/UPI webhooks to streamline daily business operations.
+**Full-Stack Product Engineer** · Shazz Digital *(Apr 2025 – Present · Chennai, India)*[cite: 3]
+- Architected and shipped production e-commerce platforms, booking portals, and admin dashboards (Henna by Falina, Rifa RO Systems, Razack Packaging Centre)[cite: 2, 3].
+- Engineered automated WhatsApp order flows, group moderation bots, PDF quotation generators, and Razorpay/UPI webhooks to streamline daily business operations[cite: 2, 3].
 - Delivered hands-on Power BI, DAX, and Power Query ETL workshops for **50+ working professionals** across client teams in Chennai.
 
-**AR Process Executive** · Omega Healthcare Management Services *(Sep 2024 – Mar 2025 · Chennai, India)*
+**AR Process Executive** · Omega Healthcare Management Services *(Sep 2024 – Mar 2025 · Chennai, India)*[cite: 3]
 - Audited daily healthcare Accounts Receivable (AR) transaction databases, running data-quality checks to eliminate anomalies and maintain reporting accuracy.
 - Built advanced Excel audit matrices to track authorization trends, reducing daily data reporting errors by **15%**.
 - Enforced strict information-security and compliance protocols across high-volume billing and sensitive account records.
@@ -71,8 +72,8 @@ Analytical, execution-focused engineer combining a foundation in business data a
 
 | Institution | Degree | Period |
 | :--- | :--- | :--- |
-| **University of Madras** | Master of Business Administration (MBA), Business Data Analytics | Jul 2024 – Dec 2026 |
-| **The New College, Chennai** | Bachelor of Commerce (B.Com), Corporate Secretaryship *(First Class)* | Jun 2021 – May 2024 |
+| **University of Madras** | Master of Business Administration (MBA), Business Data Analytics[cite: 3] | Jul 2024 – Dec 2026 |
+| **The New College, Chennai** | Bachelor of Commerce (B.Com), Corporate Secretaryship *(First Class)*[cite: 3] | Jun 2021 – May 2024 |
 
 ---
 
