@@ -48,12 +48,12 @@ Analytical, execution-focused engineer combining a foundation in business data a
 
 ### Experience
 
-**Full-Stack Product Engineer** · Shazz Digital *(Apr 2025 – Present · Chennai, India)*[cite: 3]
-- Architected and shipped production e-commerce platforms, booking portals, and admin dashboards (Henna by Falina, Rifa RO Systems, Razack Packaging Centre)[cite: 2, 3].
-- Engineered automated WhatsApp order flows, group moderation bots, PDF quotation generators, and Razorpay/UPI webhooks to streamline daily business operations[cite: 2, 3].
+**Full-Stack Product Engineer** · Shazz Digital *(Apr 2025 – Present · Chennai, India)*
+- Architected and shipped production e-commerce platforms, booking portals, and admin dashboards (Henna by Falina, Rifa RO Systems, Razack Packaging Centre).
+- Engineered automated WhatsApp order flows, group moderation bots, PDF quotation generators, and Razorpay/UPI webhooks to streamline daily business operations.
 - Delivered hands-on Power BI, DAX, and Power Query ETL workshops for **50+ working professionals** across client teams in Chennai.
 
-**AR Process Executive** · Omega Healthcare Management Services *(Sep 2024 – Mar 2025 · Chennai, India)*[cite: 3]
+**AR Process Executive** · Omega Healthcare Management Services *(Sep 2024 – Mar 2025 · Chennai, India)*
 - Audited daily healthcare Accounts Receivable (AR) transaction databases, running data-quality checks to eliminate anomalies and maintain reporting accuracy.
 - Built advanced Excel audit matrices to track authorization trends, reducing daily data reporting errors by **15%**.
 - Enforced strict information-security and compliance protocols across high-volume billing and sensitive account records.
@@ -72,8 +72,8 @@ Analytical, execution-focused engineer combining a foundation in business data a
 
 | Institution | Degree | Period |
 | :--- | :--- | :--- |
-| **University of Madras** | Master of Business Administration (MBA), Business Data Analytics[cite: 3] | Jul 2024 – Dec 2026 |
-| **The New College, Chennai** | Bachelor of Commerce (B.Com), Corporate Secretaryship *(First Class)*[cite: 3] | Jun 2021 – May 2024 |
+| **University of Madras** | Master of Business Administration (MBA), Business Data Analytics | Jul 2024 – Dec 2026 |
+| **The New College, Chennai** | Bachelor of Commerce (B.Com), Corporate Secretaryship *(First Class)* | Jun 2021 – May 2024 |
 
 ---
 
