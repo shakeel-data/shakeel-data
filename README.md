@@ -73,7 +73,7 @@ Analytical, execution-focused engineer combining a foundation in business data a
 | Institution | Degree | Period |
 | :--- | :--- | :--- |
 | **University of Madras** | Master of Business Administration (MBA), Business Data Analytics | Jul 2024 – Dec 2026 |
-| **The New College, Chennai** | Bachelor of Commerce (B.Com), Corporate Secretaryship *(First Class)* | Jun 2021 – May 2024 |
+| **The New College, Chennai** | Bachelor of Commerce (B.Com), Corporate Secretaryship | Jun 2021 – May 2024 |
 
 ---
 
